@@ -7,7 +7,7 @@ import {Window} from "./Window.tsx";
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-      <Window name={"Miniteur"}>
+      <Window name={"Minuteur"}>
           <App/>
       </Window>
   </StrictMode>,

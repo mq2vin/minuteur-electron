@@ -2,7 +2,7 @@
 
 import {Home} from "./pages/Home.tsx";
 import { HashRouter, Routes, Route } from 'react-router-dom'
-import {Timer} from "./Timer.tsx";
+import {Timer} from "./pages/Timer.tsx";
 
 function App() {
 
