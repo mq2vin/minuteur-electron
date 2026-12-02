@@ -46,6 +46,7 @@ export function Home() {
                     <button onClick={()=> handleMinuteAndSecondChange(seconds - 1, "second")}>▼</button>
                 </div>
             </div>
+
             <div style={{textAlign: 'center', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '10px'}}>
                 <button
                     disabled={hour == 0 && minute == 0 && seconds == 0}
